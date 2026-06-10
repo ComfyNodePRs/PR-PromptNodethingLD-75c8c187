@@ -1,0 +1,13 @@
+[project]
+name = "PromptNodethingLD"
+version = "4.0.0"
+description = "Cinematic AI prompt generation for ComfyUI — three-pass pipeline for LTX video"
+license = { text = "MIT" }
+
+[project.urls]
+Repository = "https://github.com/verqqa/PromptNodethingLD"
+
+[tool.comfy]
+PublisherId = "verqqa"
+DisplayName = "Cinematic Prompt LD"
+Icon = "https://raw.githubusercontent.com/verqqa/PromptNodethingLD/main/icon.png"
