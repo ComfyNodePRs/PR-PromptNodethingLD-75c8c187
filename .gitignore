@@ -1,0 +1,59 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ComfyUI runtime files
+*.ckpt
+*.safetensors
+*.gguf
+*.bin
+input/
+output/
+temp/
+
+# Logs
+*.log
+logs/
+
+# Node test outputs
+test_outputs/
+*.mp4
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# Local config overrides
+config.local.py
+local_settings.py
