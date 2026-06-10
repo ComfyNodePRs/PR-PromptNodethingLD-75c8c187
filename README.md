@@ -131,6 +131,6 @@ else:
 
 ---
 
-## License
+## Credits
 
-See LICENSE file.
+**Sean (Lora-Daddy
